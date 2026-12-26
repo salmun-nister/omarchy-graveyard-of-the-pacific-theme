@@ -1,4 +1,6 @@
-# Graveyard of the Pacific
+<h1 align="center">Graveyard of the Pacific</h1>
+
+<p align="center"><a href="https://themes.omarchy.org/themes/graveyard-of-the-pacific"><img src="https://themes.omarchy.org/badge.svg" alt="Listed on Omarchy Theme Marketplace"></a></p>
 
 A dark, moody Omarchy theme built from smoky coastal basalt, sea-fog, warm salt-linen, and tarnished brass, featuring 12 original wallpapers of historical Pacific Northwest shipwrecks and lighthouses from the Graveyard of the Pacific.
 
